@@ -164,54 +164,75 @@ Welcome To The BCA Department Of Axis Colleges. Here, We Focus On Providing Qual
                 <td bgcolor="WHITE">75,000</td>
         </table>
      <h1><U>ADMISSION FORM~</h1></u>
-            
-    <form method="post" autocomplete="on" align="center" style="font-size: larger;" style="padding: 0cap;">
-      <label for="name">FULL NAME</label>
-      <input id="name" name="name" type="text" required placeholder="e.g. Devansh Kumar"/>
+    <div class="admission-demo" align="center"
+     style="font-size: larger; padding: 10px;">
 
-      <div class="row">
+    <h2>ADMISSION FORM (DEMO)</h2>
+
+    <label for="name">FULL NAME</label>
+    <input id="name" type="text"
+           placeholder="e.g. Devansh Kumar">
+
+    <div class="row">
         <div>
-          <label for="dob">DATE OF BIRTH</label>
-          <input id="dob" name="dob" type="date" required />
+            <label for="dob">DATE OF BIRTH</label>
+            <input id="dob" type="date">
         </div>
 
         <div>
-          <label for="phone">PHONE NO.</label>
-          <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" placeholder="10 digit number" required />
+            <label for="phone">PHONE NO.</label>
+            <input id="phone" type="tel"
+                   placeholder="10 digit number">
         </div>
-      </div>
+    </div>
 
-      <label>GENDER</label>
-      <div class="row" style="gap:6px;">
-        <label><input type="radio" name="gender" value="Male" required> Male</label>
-        <label><input type="radio" name="gender" value="Female"> Female</label>
-        <label><input type="radio" name="gender" value="Other"> Other</label>
-      </div>
+    <label>GENDER</label>
+    <div class="row" style="gap:6px;">
+        <label><input type="radio" name="gender"> Male</label>
+        <label><input type="radio" name="gender"> Female</label>
+        <label><input type="radio" name="gender"> Other</label>
+    </div>
 
-      <div><label for="email">EMAIL</label>
-      <input id="email" name="email" type="email" required placeholder="example@domain.com"/></div>
+    <div>
+        <label for="email">EMAIL</label>
+        <input id="email" type="email"
+               placeholder="example@domain.com">
+    </div>
 
-      <div><label for="course">COURSE APPLYING FOR~</label>
-      <select id="course" name="course" required>
-        <option value="">-- Select --</option>
-        <option>B.Sc. Computer Science</option>
-        <option>B.A.</option>
-        <option>B.Com</option> 
-        <option>B.Tech</option>
-        <option>BCA</option>
-        <option>BBA</option>
-        <option>DIPLOMA</option>
-      </select></div>
+    <div>
+        <label for="course">COURSE APPLYING FOR</label>
+        <select id="course">
+            <option value="">-- Select --</option>
+            <option>B.Sc. Computer Science</option>
+            <option>B.A.</option>
+            <option>B.Com</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>DIPLOMA</option>
+        </select>
+    </div>
 
-      <label for="notes">ADDITIONAL NOTE</label>
-      <textarea id="notes" name="notes" rows="3" placeholder="Allergies, accommodations, etc."></textarea>
+    <label for="notes">ADDITIONAL NOTE</label>
+    <textarea id="notes" rows="3"
+              placeholder="Demo only"></textarea>
 
-      <div class="actions">
-        <button type="reset">RESET</button>
-        <button type="submit">SUBMIT</button>
-      </div>
-    </form>
-             
+    <div class="actions">
+        <button type="reset"
+                onclick="this.closest('.admission-demo').querySelectorAll('input, textarea, select').forEach(e => { if(e.type === 'radio') e.checked = false; else e.value = ''; })">
+            RESET
+        </button>
+
+        <button type="button"
+                onclick="alert('This is a demo form. No information is submitted or stored.')">
+            DEMO SUBMIT
+        </button>
+    </div>
+
+    <p>This is an educational demo.
+       No information is collected or stored.</p>
+
+</div>             
         <h1><u>Contact Us</h1></u>
         <p><b>Address: Axis College, Kanpur, Uttar Pradesh</p>
         <p>Email: info@axiscollege.edu.in</p>
